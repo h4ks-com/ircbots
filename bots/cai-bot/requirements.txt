@@ -1,4 +1,4 @@
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 async_lru==2.0.5
 re-ircbot==2.0.16.dev0
 requests==2.32.5
